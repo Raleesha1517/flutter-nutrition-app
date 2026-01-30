@@ -1,0 +1,14 @@
+{
+  "appTitle": "Nutrition App",
+  "welcome": "Welcome",
+  "hello": "Hello",
+  "theme": "Theme",
+  "selectLanguage": "Select Language",
+  "sex": "Girl or Boy",
+  "age": "Age",
+  "height": "Height",
+  "weight": "Weight",
+  "wh": "W / H",
+  "appPurposeTitle": "Helping you understand your child better",
+  "appPurposeSubtitle": "Track growth, nutrition, and health with care"
+}
