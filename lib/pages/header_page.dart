@@ -51,7 +51,7 @@ class _HeaderPageState extends State<HeaderPage> {
                   shape: BoxShape.circle,
                 ),
                 child: Image.asset(
-                  themeProvider.isDarkMode
+                  themeProvider.isBoyTheme
                       ? 'lib/images/boy.png'
                       : 'lib/images/girl.png',
                   width: 22,

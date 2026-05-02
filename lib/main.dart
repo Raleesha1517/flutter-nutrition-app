@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:nutrition_app/pages/home_page.dart';
+import 'package:nutrition_app/pages/landing_page.dart';
 import 'package:nutrition_app/pages/login_page.dart';
 import 'package:nutrition_app/pages/register_page.dart';
 import 'package:nutrition_app/providers/locale_providers.dart';
@@ -49,7 +50,7 @@ class MyApp extends StatelessWidget {
       // 🎨 Theme
       theme: themeProvider.themeData,
 
-      home: HomePage(),
+      home: const LandingPage(),
     );
   }
 }

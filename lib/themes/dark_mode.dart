@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-ThemeData darkMode = ThemeData(
+ThemeData boyTheme = ThemeData(
   brightness: Brightness.dark,
   colorScheme: const ColorScheme.dark(
     background: Color.fromARGB(255, 199, 211, 238), // Deep navy (easy on eyes)

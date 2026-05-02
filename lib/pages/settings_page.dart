@@ -48,7 +48,7 @@ class SettingsPage extends StatelessWidget {
                     ],
                   ),
                   child: Image.asset(
-                    context.watch<ThemeProvider>().isDarkMode
+                    context.watch<ThemeProvider>().isBoyTheme
                         ? 'lib/images/boy.png'
                         : 'lib/images/girl.png',
                     width: 36,
